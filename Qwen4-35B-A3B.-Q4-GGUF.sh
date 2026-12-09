@@ -19,7 +19,7 @@ LLAMA_DIR="${WORKSPACE}/llama.cpp"
 # ---------- Server config (ปรับได้ตามต้องการ) ----------
 HOST="0.0.0.0"
 PORT=8000
-CTX_SIZE=32768          # เพิ่มเป็น 65536 / 131072 ได้ถ้า VRAM เหลือ
+CTX_SIZE=65536          # เพิ่มเป็น 65536 / 131072 ได้ถ้า VRAM เหลือ
 N_GPU_LAYERS=99         # offload ทั้งหมดลง GPU
 BATCH_SIZE=2048
 UBATCH_SIZE=512
