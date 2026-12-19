@@ -111,5 +111,5 @@ exec "${LLAMA_DIR}/build/bin/llama-server" \
   --ubatch-size "${UBATCH_SIZE}" \
   --threads "${THREADS}" \
   --jinja \
-  --np 1 \
+  --parallel 1 \
   --verbose
