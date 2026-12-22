@@ -12,7 +12,7 @@ MODEL_DIR="/root/models"
 BUILD_DIR="/root/llama.cpp"
 LLAMA_VERSION="v1.1.0"
 CUDA_ARCH="86;89;90"          # A40=86, L40/L40S=89, H100=90 (แก้ให้ตรง GPU เพื่อ build เร็วขึ้น)
-CTX_SIZE="${CTX_SIZE:-32768}"
+CTX_SIZE="${CTX_SIZE:-65536}"  #CTX 65K.
 N_GPU_LAYERS="${N_GPU_LAYERS:-999}"
 PORT="${PORT:-8080}"
 
